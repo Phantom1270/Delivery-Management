@@ -1,5 +1,5 @@
 import { query } from '../../config/db.js';
-import bcrypt from 'bcrypt';
+import bcrypt from 'bcryptjs';
 import jwt from 'jsonwebtoken';
 
 export const loginAdmin = async (email, password) => {

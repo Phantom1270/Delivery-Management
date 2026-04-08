@@ -3,7 +3,7 @@ import app from './app.js';
 import { logger } from './services/loggerService.js';
 import { initSocket } from './services/socketService.js';
 import { query } from './config/db.js';
-import bcrypt from 'bcrypt';
+import bcrypt from 'bcryptjs';
 import dotenv from 'dotenv';
 
 dotenv.config();
